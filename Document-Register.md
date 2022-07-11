@@ -17,6 +17,4 @@ Informal notes, anything from a photo of a napkin or whiteboard sketch to a neat
 
 | #   | Title | Author | Creation | Modification | Version | Native |
 | :-: | :---- | :----- | :------- | :----------- | :------ | :----- |
-<!--
 | 10   | [Class to Class Join Point](https://github.com/modelint/bridge/wiki/tn-10-Class-to-Class-Join-Point) | Leon Starr | 2022-7-5 | 2022-7-11 | 0.2.0 in progress | Wiki| 
--->
