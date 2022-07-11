@@ -1,4 +1,6 @@
-Some model element that can be mapped to the same or a different element in another model (across a Bridge).
+Some instance of a metamodel element that is mapped to the same or a different metamodel instance in another model (across a Bridge).
+
+In xUML these could be specific classes, attributes, states, and a variety of other metamodel instances.
 
 ### Identifiers
 1. ID + Model
