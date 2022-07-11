@@ -13,7 +13,7 @@
 
 ## Bridge Subsystem
 
-#### [Bridge Subsystem Class Diagram]()
+#### [Bridge Subsystem Class Diagram](https://github.com/modelint/bridge/blob/main/models/bridge-subsystem-cd.pdf)
 
 #### Classes
 
