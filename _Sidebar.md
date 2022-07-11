@@ -18,15 +18,15 @@
 #### Classes
 
 + [[Bridge]]
-+ [[Bridgeable Element, BE]]
-+ [[Bridgeable Element Specification, BE_SPEC]]
-+ [[Bridgeable Operation, BOP]]
-+ [[Client Facing Join Point, CFJP]]
-+ [[Join Point Operation, JPO]]
-+ [[Join Point, JP]]
++ [[Bridgeable Element]]
++ [[Bridgeable Element Specification]]
++ [[Bridgeable Operation]]
++ [[Client Facing Join Point]]
++ [[Join Point Operation]]
++ [[Join Point]]
 + [[Mapping]]
 + [[Model]]
-+ [[Service Facing Join Point, SFJP]]
++ [[Service Facing Join Point]]
 
 
 #### Relationships
