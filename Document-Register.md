@@ -9,7 +9,7 @@ Here are all the System level subsystems:
 
 | #   | Title | Author | Creation | Modification | Version | Native | Other |
 | :-: | :---- | :----- | :------- | :----------- | :------ | :--    | :--   |
-| 1   | [Bridge Subsystem Class Model](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Domain-Subsystem) | Leon Starr | 2022-7-10 | 2022-7-10 | 0.2.0 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/class-metamodel/domain-subsystem) | 1-99
+| 1   | [Bridge Subsystem Class Model](https://github.com/modelint/bridge/tree/main/models) | Leon Starr | 2022-7-10 | 2022-7-10 | 0.2.0 | [Flatland]() | 1-99
 
 ## Technical Notes
 
