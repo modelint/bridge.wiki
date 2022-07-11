@@ -18,5 +18,5 @@ Informal notes, anything from a photo of a napkin or whiteboard sketch to a neat
 | #   | Title | Author | Creation | Modification | Version | Native |
 | :-: | :---- | :----- | :------- | :----------- | :------ | :----- |
 <!--
-| 1   | [Half Table Study: Animation Example](https://github.com/modelint/shlaer-mellor-metamodel/wiki/tn-1-Half-Table-Study:-Animation-Example) | Leon Starr | 2022-6-4 | 2022-7-1 | 0.3.1 | Wiki|
+| 10   | [Class to Class Join Point](https://github.com/modelint/bridge/wiki/tn-10-Class-to-Class-Join-Point) | Leon Starr | 2022-7-5 | 2022-7-11 | 0.2.0 in progress | Wiki| 
 -->
