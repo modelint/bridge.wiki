@@ -24,9 +24,9 @@ If a system is initialized with a static population, that table is filled in dur
 
 ### Dynamic instance correlation
 
-If instances of the mapped classes are created and deleted during runtime, the instance correspondence table is typically empty initially.
+If instances of the mapped classes are created and deleted during runtime, the instance correspondence table is initially empty. (Actually, it doesn't have to be since some dynamic instances could be pre-populated during initialization).
 
-One domain will initiate creation and usually deletion as well. The other domain must supply an EE operation to be invoked whenever a creation or deletion action (regardless of context) is initiated in the other domain. The MX domain is responsible for ensuring that an initiated create or delete triggers the associated EE operation.
+Regardless, one domain will implicitly initiate creation and usually deletion as well. The other domain must supply an EE operation to be invoked whenever a creation or deletion action (regardless of context) is initiated in the other domain. The MX domain is responsible for ensuring that an initiated create or delete triggers the associated EE operation.
 
 From the Animation example consider the creation of a Light instance in the Scene Application client domain and its corresponding Actor in the Animation service domain.
 
