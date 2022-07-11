@@ -6,7 +6,10 @@
 
 ### Technical Notes
 
-(None yet)
+#### [10 Class to Class Join Point](https://github.com/modelint/bridge/wiki/tn-10-Class-to-Class-Join-Point)
+
+
+
 
 
 ---
