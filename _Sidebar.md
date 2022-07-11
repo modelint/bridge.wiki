@@ -11,9 +11,9 @@
 
 ---
 
-## Graph Subsystem
+## Bridge Subsystem
 
-#### [Graph Subsystem Class Diagram](https://github.com/modelint/dataflow-semantics/blob/main/graph-subsystem/graph-cd.pdf)
+#### [Bridge Subsystem Class Diagram]()
 
 #### Classes
 
