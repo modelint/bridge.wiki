@@ -26,7 +26,7 @@ If a system is initialized with a static population, that table is filled in dur
 
 If instances of the mapped classes are created and deleted during runtime, the instance correspondence table is initially empty. (Actually, it doesn't have to be since some dynamic instances could be pre-populated during initialization).
 
-In our example, the client domain will implicitly initiate create and deletion. In other words, the create and delete statements for instance of Light, Shape, etc in the Scene domain will not be adorned in any way to indicate there is a mapping to another domain. The modeler indicates this choice by defining both the create and delete actions as Join Point Operations, each set to the implicit mode of expression.
+In our example, the client domain will implicitly initiate creation and deletion. In other words, the create and delete actions for instance of Light, Shape, etc in the Scene domain will not be adorned in any way to indicate there is a mapping to another domain. The modeler indicates this choice by defining both the create and delete actions as Join Point Operations, each set to the implicit mode of expression. In this way the modeler indicates that these operation on the associated Bridgeable Elements must be mapped to some
 
 Regardless, one domain will implicitly initiate creation and usually deletion as well. The other domain must supply an EE operation to be invoked whenever a creation or deletion action (regardless of context) is initiated in the other domain. The MX domain is responsible for ensuring that an initiated create or delete triggers the associated EE operation.
 
