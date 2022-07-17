@@ -2,7 +2,9 @@ _mint.bridge.tn.11 / Leon Starr / Version 0.2.0 / 22-7-17
 
 In this tech note we will be using the Animation example and will be using terminology from the [Shlaer-Mellor Metamodel](https://github.com/modelint/shlaer-mellor-metamodel).
 
-Our first mapping is from those classes in the application domain that are to be animated. We want to create an instance for each in the `Actor Type` class.
+Our first mapping is from those classes in the application domain that are to be animated. We want to create an instance for each in the `Actor Type` class. Here are the relevant classes:
+
+[[images/tn-11-5.png]]
 
 Specifically, we want each class name of a marked class (Animatable Entity marking) in the Scene Application domain (client) to be a value of `Actor Type.Name` attribute for some instance of the Actor Type class.
 
