@@ -26,9 +26,3 @@ This is all the information the model compiler needs from the modeler to build t
 How is this information used? We need to think about whether something happens at runtime or during system assembly. In the latter case, we need to generate an initial population in the service domain before that domain is compiled. And this is what we want to do with our example.
 
 Some feature triggered at assembly time must take the Service Facing Join Point population (or the joined half tables) as input and then create an initial instance population for the Actor Type class.
-
-But we also need to generate an initial population of the Parameter instances, each referencing an instance of Actor Type, so let's see what's required to get that accomplished. In fact, let's consider all the mappings we will need to create an instance of Parameter.
-
-[[images/bridge-subsystem/tn-1-100.png]]
-
-Hmm, there's a lot of work to do, so let's simplify a bit and focus on a simplified Parameter instance with nothing more than the Name and `Actor type` attribute values set. Then we'll see what we can do about the rest.
