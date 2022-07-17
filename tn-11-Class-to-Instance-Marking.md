@@ -1,11 +1,13 @@
 _mint.bridge.tn.11 / Leon Starr / Version 0.2.0 / 22-7-17
 
+In this tech note we will be using the Animation example and will be using terminology from the [Shlaer-Mellor Metamodel](https://github.com/modelint/shlaer-mellor-metamodel).
+
 Our first mapping is from those classes in the application domain that are to be animated. We want to create an instance for each in the `Actor Type` class.
 
 Specifically, we want each class name of a marked class (Animatable Entity marking) in the Scene Application domain (client) to be a value of `Actor Type.Name` attribute for some instance of the Actor Type class.
 
 Now there is no metamodel element for a class name, but we do have [Class](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Class), and that provides `Class.Name`, so that's the [[Metaclass Entity]] of interest on the client side.
-[
+
 On the service side we are interested in `Actor Type.Name` which happens to be an identifier. This is no coincidence, it has to be an identifier, otherwise we don't guarantee a separate instance per class in the client. The most specific Bridge Element would actually be [Identifier Attribute](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Identifier-Attribute). Since we don't want to map the Class.Name to multiple Identifier Attributes, we won't use Identifier. It's one specific Identifier Attribute that we need to target, and it really needs to also be the whole Identifier, i.e. a single attribute identifier.
 
 Our tables then would look like this:
