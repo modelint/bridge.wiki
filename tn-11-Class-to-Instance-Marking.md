@@ -13,11 +13,11 @@ On the service side we are interested in `Actor Type.Name` which happens to be a
 Our tables then would look like this:
 
 
-[[images/bridge-subsystem/tn-11-10.png]]
+[[images/tn-11-10.png]]
 
 The marking process prior to system assembly will populate the Join Point and, most importantly, the Service Facing Join Point class. This provides all information to generate these combined half tables, by performing joins on the Bridge Element subclasses using the BE ID's.
 
-[[images/bridge-subsystem/tn-11-20.png]]
+[[images/tn-11-20.png]]
 
 This is all the information the model compiler needs from the modeler to build the class to instance mapping. Specifically, the analyst names a marking, chooses the two Bridge Element subclass to map and instantiates the Join Point super and subclasses. In practice, the marking facility should be able to perform the population of the Join Point classes automatically.
 
