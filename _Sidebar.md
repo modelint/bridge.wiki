@@ -22,13 +22,16 @@
 
 + [[Bridge]]
 + [[Bridgeable Element]]
-+ [[Bridgeable Element Specification]]
-+ [[Bridgeable Operation]]
 + [[Client Facing Join Point]]
-+ [[Join Point Operation]]
 + [[Join Point]]
++ [[Marking]]
 + [[Mapping]]
++ [[Metaclass Entity]]
++ [[Metaclass Operation]]
++ [[Metaclass]]
 + [[Model]]
++ [[Model Element]]
++ [[Model Operation]]
 + [[Service Facing Join Point]]
 
 
@@ -41,3 +44,7 @@
 + [[R6]]
 + [[R7]]
 + [[R8]]
++ [[R9]]
++ [[R10]]
++ [[R11]]
++ [[R12]]
