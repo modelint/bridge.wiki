@@ -10,7 +10,7 @@ Instead of defining an SIO external entity in the client domain, we will use the
 
 Here are the redefined external entities and their operations on each side of the bridge.
 
-[[images/bridge-subsystem/tn-3-10.png]]
+[[images/tn-3-10.png]]
 
 Next we introduce two additional subclasses of Bridgeable Entity (BE) so that we can define our Join Points.
 
