@@ -6,9 +6,6 @@ To have an Attribute in the client represented as an instance in the service, we
 
 [[images/tn-12-5.png]]
 
-
-
-
 That's all the information we need to figure out what name value to use for each instance of Parameter.
 
 Here are the populated tables:
@@ -19,7 +16,7 @@ And the result of joining on the Bridgeable Element ID's give us:
 
 [[images/tn-12-20.png]]
 
-The `Actor type` referential attribute matches the name of the class defining the animatable attribute.
+But we can't create an instance of Parameter without supplying a value for the `Actor type` referential attribute.
 
 Here we are mapping a class name to an attribute name. Here are the mapping tables for that:
 
