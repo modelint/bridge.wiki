@@ -6,6 +6,8 @@
 
 ### Technical Notes
 
+#### [3 Half Table Study: Signal IO MTC Example](https://github.com/modelint/bridge/wiki/tn-3-Half-Table-Study:-Signal-IO-MTC-Example)
+
 #### [10 Class to Class Marking](https://github.com/modelint/bridge/wiki/tn-10-Class-to-Class-Marking)
 
 #### [11 Class to Instance Marking](https://github.com/modelint/bridge/wiki/tn-11-Class-to-Instance-Marking)
