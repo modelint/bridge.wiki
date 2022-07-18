@@ -15,7 +15,7 @@ Here are the populated tables:
 
 [[images/tn-12-10.png]]
 
-And the result of joining on the Bridge Entity ID's give us:
+And the result of joining on the Bridgeable Element ID's give us:
 
 [[images/tn-12-20.png]]
 
