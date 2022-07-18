@@ -8,7 +8,7 @@
 
 #### [10 Class to Class Marking](https://github.com/modelint/bridge/wiki/tn-10-Class-to-Class-Join-Point)
 
-#### [11 Class to Instance Marking](https://github.com/modelint/bridge/wiki/tn-11-Class-to-Instance)
+#### [11 Class to Instance Marking](https://github.com/modelint/bridge/wiki/tn-11-Class-to-Instance-Marking)
 
 #### [12 Attribute to Instance Marking](https://github.com/modelint/bridge/wiki/tn-12-Attribute-to-Instance)
 
