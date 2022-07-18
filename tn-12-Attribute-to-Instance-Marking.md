@@ -18,7 +18,7 @@ And the result of joining on the Bridgeable Element ID's give us:
 
 But we can't create an instance of Parameter without supplying a value for the `Actor type` referential attribute.
 
-Here we are mapping a class name to an attribute name. Here are the mapping tables for that:
+Here we are mapping a class name to an attribute name. This is similar to the Marking defined in tn11, but we are mapping from a class to an attribute which is not necessarily an identifier attribute. Here are the mapping tables for that:
 
 [[imagestn-12-30.png]]
 
