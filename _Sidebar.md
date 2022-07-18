@@ -10,7 +10,7 @@
 
 #### [11 Class to Instance Marking](https://github.com/modelint/bridge/wiki/tn-11-Class-to-Instance-Marking)
 
-#### [12 Attribute to Instance Marking](https://github.com/modelint/bridge/wiki/tn-12-Attribute-to-Instance)
+#### [12 Attribute to Instance Marking](https://github.com/modelint/bridge/wiki/tn-12-Attribute-to-Instance-Marking)
 
 
 
