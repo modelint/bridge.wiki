@@ -6,7 +6,7 @@
 
 ### Technical Notes
 
-#### [10 Class to Class Marking](https://github.com/modelint/bridge/wiki/tn-10-Class-to-Class-Join-Point)
+#### [10 Class to Class Marking](https://github.com/modelint/bridge/wiki/tn-10-Class-to-Class-Marking)
 
 #### [11 Class to Instance Marking](https://github.com/modelint/bridge/wiki/tn-11-Class-to-Instance-Marking)
 
