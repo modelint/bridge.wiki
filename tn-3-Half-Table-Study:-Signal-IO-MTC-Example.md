@@ -1,6 +1,6 @@
 _mint.bridge.tn.3 / Leon Starr / Version 0.3.0 in progress / 22-7-18_
 
-Chapter eight of [\[MTC\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#mtc-models-to-code-leon-starr-andrew-mangogna-stephen-mellor) examines bridging necessary to suppor the auto lubrication example. In this note we will re-examine some of that bridging in the context of our bridge subsystem work.
+Chapter eight of [\[MTC\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#mtc-models-to-code-leon-starr-andrew-mangogna-stephen-mellor) examines bridging necessary to support the auto lubrication example. In this note we will re-examine some of that bridging in the context of our bridge subsystem work.
 
 ### Turning things on and off
 
