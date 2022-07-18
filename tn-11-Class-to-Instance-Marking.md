@@ -1,4 +1,4 @@
-_mint.bridge.tn.11 / Leon Starr / Version 0.2.0 / 22-7-17
+_mint.bridge.tn.11 / Leon Starr / Version 0.2.0 / 22-7-17_
 
 In this tech note we will be using the Animation example and will be using terminology from the [Shlaer-Mellor Metamodel](https://github.com/modelint/shlaer-mellor-metamodel).
 
