@@ -6,17 +6,17 @@ To have an Attribute in the client represented as an instance in the service, we
 
 Here are the populated tables:
 
-[[images/bridge-subsystem/tn-1-110.png]]
+[[images/tn-12-10.png]]
 
 And the result of joining on the Bridge Entity ID's give us:
 
-[[images/bridge-subsystem/tn-1-120.png]]
+[[images/tn-12-20.png]]
 
 The `Actor type` referential attribute matches the name of the class defining the animatable attribute.
 
 Here we are mapping a class name to an attribute name. Here are the mapping tables for that:
 
-[[images/bridge-subsystem/tn-1-130.png]]
+[[imagestn-12-30.png]]
 
 Next let's deal with the `Parameter.Value type` attribute. For each animatable attribute in the client domain we need to decide whether or not that type is represented by a numeric, interpolatable value in the Parameter domain. Color, for example, has the Color Temp data type. The base of this type is Rational which supports numeric interpolation. While we use a constrained type like Color Temp in the Scene Application domain because we need to be careful not to assign an illegal value, there is no such type defined in the Animation domain.
 
