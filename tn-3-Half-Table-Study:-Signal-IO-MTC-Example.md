@@ -23,15 +23,14 @@ The relevant Metaclasses are EE Operation and Mapped Parameter Value as shown:
 
 [[images/tn-3-15.png]]
 
-As usual, the modeler is responsible for selecting the Join Points and mapping them. Mapped Parameter Value is similar
-to Mapped Attribute Value introduced in tn1. Once again, the values are really just type selector operations which, in
-this case, are defined on the Boolean type.
+As usual, the modeler is responsible for selecting the Join Points and mapping them. The values are 
+type selector operations which, in this case, are defined on the Boolean type.
+
+[[images/tn-3-20.png]]
 
 But we're not done yet since an invocation of either of the client's EE operations must map from the associated Injector
 instance to some instance of IO Point. We know the value to write to an IO Point, but we need to know which IO Point to
-write! This means that we need a class to class mapping as shown:
-
-[[images/tn-3-20.png]]
+write! This means that we need a class to class mapping as described in [tn10](https://github.com/modelint/bridge/wiki/tn-10-Class-to-Class-Marking).
 
 ### Start and Stop Monitoring
 
