@@ -31,7 +31,7 @@ But we're not done yet since an invocation of either of the client's EE operatio
 instance to some instance of IO Point. We know the value to write to an IO Point, but we need to know which IO Point to
 write! This means that we need a class to class mapping as shown:
 
-[[images/tn-3-30x.png]]
+[[images/tn-3-20.png]]
 
 ### Start and Stop Monitoring
 
