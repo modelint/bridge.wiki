@@ -16,13 +16,10 @@ in [\[EE\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#e
 and define an INJECTOR EE instead. The start and stop operations will be considered EE egress operations. We must then
 map them to some element or elements in the SIO domain.
 
-The relevant Metaclasses are EE Operation and Mapped Parameter Value as shown:
 
 [[images/tn-3-10.png]]
 
-
-
-Next we introduce two additional subclasses of Bridgeable Entity (BE) so that we can define our Join Points.
+The relevant Metaclasses are EE Operation and Mapped Parameter Value as shown:
 
 [[images/tn-3-15.png]]
 
@@ -34,7 +31,7 @@ But we're not done yet since an invocation of either of the client's EE operatio
 instance to some instance of IO Point. We know the value to write to an IO Point, but we need to know which IO Point to
 write! This means that we need a class to class mapping as shown:
 
-[[images/tn-3-30.png]]
+[[images/tn-3-30x.png]]
 
 ### Start and Stop Monitoring
 
