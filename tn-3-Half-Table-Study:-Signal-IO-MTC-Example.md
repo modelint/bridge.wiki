@@ -1,39 +1,55 @@
-_mint.bridge.tn.3 / Leon Starr / Version 0.3.0 in progress / 22-7-18_
+_mint.bridge.tn.3 / Leon Starr / Version 0.3.1 in progress / 22-7-23_
 
 Chapter eight of [\[MTC\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#mtc-models-to-code-leon-starr-andrew-mangogna-stephen-mellor) examines bridging necessary to support the auto lubrication example. In this note we will re-examine some of that bridging in the context of our bridge domain work.
 
 ### Turning things on and off
 
-In our Lubrication client domain we have an Injector class and we need to command the start and stop of injection for each injector via the Signal IO (SIO) service domain. There are a couple of ways that we could do this. In the book, we invoke a `Start injecting` or `Stop` EE operation on an SIO EE. This, in turn, is mapped to an EE defined in the SIO domain. Another possibility would be to dispense with the start/stop EE operations on the client side and simply map certain Injector states such that entry into those states would implicitly start or stop injection. There are merits and disadvantages to the second approach, so we will consider it later and stick to the first idea.
+In our Lubrication client domain we have an Injector class and we need to command the start and stop of injection for
+each injector via the Signal IO (SIO) service domain. There are a couple of ways that we could do this. In the book, we
+invoke a `Start injecting` or `Stop` EE operation on an SIO EE. This, in turn, is mapped to an EE defined in the SIO
+domain. Another possibility would be to dispense with the start/stop EE operations on the client side and simply map
+certain Injector states such that entry into those states would implicitly start or stop injection. There are merits and
+disadvantages to the second approach, so we will consider it later and stick to the first idea.
 
-Instead of defining an SIO external entity in the client domain, we will use the class proxy approach defined in [\[EE\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#ee-notes-on-external-entities-in-xuml-organizing-and-understanding-bridging) and define an INJECTOR EE instead. The start and stop operations will be considered EE egress operations. We must then map them to some element in the SIO domain.
+Instead of defining an SIO external entity in the client domain, we will use the class proxy approach defined
+in [\[EE\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#ee-notes-on-external-entities-in-xuml-organizing-and-understanding-bridging)
+and define an INJECTOR EE instead. The start and stop operations will be considered EE egress operations. We must then
+map them to some element or elements in the SIO domain.
 
-Here are the redefined external entities and their operations on each side of the bridge.
+The relevant Metaclasses are EE Operation and Mapped Parameter Value as shown:
 
 [[images/tn-3-10.png]]
 
+
+
 Next we introduce two additional subclasses of Bridgeable Entity (BE) so that we can define our Join Points.
 
-[[images/bridge-subsystem/tn-3-20.png]]
+[[images/tn-3-20.png]]
 
-As usual, the modeler is responsible for selecting the Join Points and mapping them. Mapped Parameter Value is similar to Mapped Attribute Value introduced in tn1. Once again, the values are really just type selector operations which, in this case, are defined on the Boolean type.
+As usual, the modeler is responsible for selecting the Join Points and mapping them. Mapped Parameter Value is similar
+to Mapped Attribute Value introduced in tn1. Once again, the values are really just type selector operations which, in
+this case, are defined on the Boolean type.
 
-But we're not done yet since an invocation of either of the client's EE operations must map from the associated Injector instance to some instance of IO Point. We know the value to write to an IO Point, but we need to know which IO Point to write! This means that we need a class to class mapping as shown:
+But we're not done yet since an invocation of either of the client's EE operations must map from the associated Injector
+instance to some instance of IO Point. We know the value to write to an IO Point, but we need to know which IO Point to
+write! This means that we need a class to class mapping as shown:
 
-[[images/bridge-subsystem/tn-3-30.png]]
-
+[[images/tn-3-30.png]]
 
 ### Start and Stop Monitoring
 
-We are going to recast this example similarly. In [MTC] A `Start monitoring` a signal to an EE in the client is mapped to an event specification in the service and instances of Injector in the client are mapped to instances of `Conversion Group` in the service.
+We are going to recast this example similarly. In [MTC] A `Start monitoring` a signal to an EE in the client is mapped
+to an event specification in the service and instances of Injector in the client are mapped to instances
+of `Conversion Group` in the service.
 
-We add an EE for the SIO Conversion Group class named CGROUP. And then, instead of mapping signals to event specifications as we did in [MTC], we simply map EE operations together on both sides.
+We add an EE for the SIO Conversion Group class named CGROUP. And then, instead of mapping signals to event
+specifications as we did in [MTC], we simply map EE operations together on both sides.
 
-[[images/bridge-subsystem/tn-3-40.png]]
+[[images/tn-3-40.png]]
 
 The next step is to define the ee operations on the service side.
 
-[[images/bridge-subsystem/tn-3-50.png]]
+[[images/tn-3-50.png]]
 
 And that's it.
 
