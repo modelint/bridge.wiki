@@ -6,6 +6,8 @@
 
 ### Technical Notes
 
+#### [1 Half Table Study: Animation Example](https://github.com/modelint/bridge/wiki/tn-1-Half-Table-Study:-Animation-Example)
+
 #### [3 Half Table Study: Signal IO MTC Example](https://github.com/modelint/bridge/wiki/tn-3-Half-Table-Study:-Signal-IO-MTC-Example)
 
 #### [10 Class to Class Marking](https://github.com/modelint/bridge/wiki/tn-10-Class-to-Class-Marking)
