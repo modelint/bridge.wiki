@@ -56,27 +56,43 @@ And here are a few classes in the Scene Application having one or more attribute
 
 Now let's see how a given use case would work across both of these domains.
 
-A user creates a new animation. It's going to be very simple. It will consist of a single instance of Light (in the application domain), a single instance of Camera and two instances of Shape. The identifiers of each are `H2-S3` for the Light instance, `CAM1-STG3` for the Camera instance and `S1` and `S2` for the two Shape instances.
+A user creates a new animation. It's going to be very simple. It will consist of a single instance of Light (in the
+application domain), a single instance of Camera and two instances of Shape. The identifiers of each are `H2-S3` for the
+Light instance, `CAM1-STG3` for the Camera instance and `S1` and `S2` for the two Shape instances.
 
-We create these instances primarily in the Scene Application. You can imagine a user interface that let's us create instances putting them in various locations on a stage. Now we haven't shown x,y,z locations, stages, and so forth in our application excerpt since all we care about are a very small subset of animatable attributes and we're ignoring the structural rules that would be enforced in the Scene Application, like how many filters you can put on a Camera, etc.
+We create these instances primarily in the Scene Application. You can imagine a user interface that lets us create
+instances putting them in various locations on a stage. Now we haven't shown x,y,z locations, stages, and so forth in
+our application excerpt since all we care about are a very small subset of animatable attributes and we're ignoring the
+structural rules that would be enforced in the Scene Application, like how many filters you can put on a Camera, etc.
 
-Now, I said 'primarily' since the Animation domain does get involved a bit. Let's take a look at things from the perspective of that service domain.
+We say 'primarily' since the Animation domain does get a bit involved. Let's take a look at things from the
+perspective of that service domain.
 
-A movie consists of some number of Actors each having one or more Parameters. The values of these Parameters change over the course of the movie. Consider just one Actor and one Parameter in a movie. Let's say the Actor corresponds to some instance of Light in the Scene Application. That Actor would be associated with two Parameters, Intensity and Color. Each of these Parameters corresponds to an attribute value of some instance of the Light class in the application.
+A movie consists of some number of Actors each having one or more Parameters. The values of these Parameters change over
+the course of the movie. Consider just one Actor and one Parameter in a movie. Let's say the Actor corresponds to some
+instance of Light in the Scene Application. That Actor would be associated with two Parameters, Intensity and Color.
+Each of these Parameters corresponds to an attribute value of some instance of the Light class in the application.
 
-When a new instance of Actor is created, it creates an Event for each of its Parameters at time zero in the Movie. A default value is set for each based on its Parameter Type. Doing nothing else, the Actor will hold these same values for the duration of the movie. Let's assume our movie runs for 10 seconds.
+When a new instance of Actor is created, it creates an Event for each of its Parameters at time zero in the Movie. A
+default value is set for each based on its Parameter Type. Doing nothing else, the Actor will hold these same values for
+the duration of the movie. Let's assume our movie runs for 10 seconds.
 
-[[images/bridge-subsystem/tn-1-40.png]]
+[[images/tn-1-40.png]]
 
-The values associated with the Scene up at the top are driven from the animation. The time cursor is sitting at 0:00 where the default values have been set. So these values are reflected as the current values of the attributes of the single Light instance. If we move the time cursor forward, those values won't change since we haven't created any Events on the timeline. So let's do that now.
+The values associated with the Scene up at the top are driven from the animation. The time cursor is sitting at 0:00
+where the default values have been set. So these values are reflected as the current values of the attributes of the
+single Light instance. If we move the time cursor forward, those values won't change since we haven't created any Events
+on the timeline. So let's do that now.
 
-We move the time cursor forward to, let's say, 7 sec and increase the Intensity value to 10. Intensity runs on a scale from 1 to 10 in this application. At the current time slice, we see that the intensity value of the Light instance is 10.
+We move the time cursor forward to, let's say, 7 sec and increase the Intensity value to 10. Intensity runs on a scale
+from 1 to 10 in this application. At the current time slice, we see that the intensity value of the Light instance is 10.
 
-[[images/bridge-subsystem/tn-1-50.png]]
+[[images/tn-1-50.png]]
 
-Now we move the time cursor back to 4 seconds and we see that the Actor's Intensity value has been interpolated to an intermediate value of `7.86`. Again, the values at the current time are reflected back into the application domain.
+Now we move the time cursor back to 4 seconds and we see that the Actor's Intensity value has been interpolated to an
+intermediate value of `7.86`. Again, the values at the current time are reflected back into the application domain.
 
-[[images/bridge-subsystem/tn-1-60.png]]
+[[images/tn-1-60.png]]
 
 ### Mapping the components across the bridge
 
