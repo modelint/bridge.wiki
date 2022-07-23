@@ -24,7 +24,7 @@ The relevant Metaclasses are EE Operation and Mapped Parameter Value as shown:
 
 Next we introduce two additional subclasses of Bridgeable Entity (BE) so that we can define our Join Points.
 
-[[images/tn-3-20.png]]
+[[images/tn-3-15.png]]
 
 As usual, the modeler is responsible for selecting the Join Points and mapping them. Mapped Parameter Value is similar
 to Mapped Attribute Value introduced in tn1. Once again, the values are really just type selector operations which, in
