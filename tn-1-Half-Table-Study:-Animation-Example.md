@@ -20,15 +20,15 @@ The Scene Application domain defines the kinds of things that can be placed on t
 
 The Animation domain views the world as a big set of parameters, a timeline and a series of events in time where values are specified (not to be confused with model events). This domain doesn't know anything about the purpose or structural relationships between a light, camera, and a shape. This domain just sees independent property values varying over time. For all it cares, those properties could represent parameters in medical instrumentation. Here we see the two domains and a client service relationship.
 
-[[images/bridge-subsystem/tn-1-10.png]]
+[[images/tn-1-10.png]]
 
 Now let's take a look at an excerpt of the Animation domain's class diagram:
 
-[[images/bridge-subsystem/tn-1-20.png]]
+[[images/tn-1-20.png]]
 
 And here are a few classes in the Scene Application having one or more attributes each that can be animated:
 
-[[images/bridge-subsystem/tn-1-30.png]]
+[[images/tn-1-30.png]]
 
 Now let's see how a given use case would work across both of these domains.
 
