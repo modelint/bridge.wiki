@@ -32,6 +32,10 @@ But we're not done yet since an invocation of either of the client's EE operatio
 instance to some instance of IO Point. We know the value to write to an IO Point, but we need to know which IO Point to
 write! This means that we need a class to class mapping as described in [tn10](https://github.com/modelint/bridge/wiki/tn-10-Class-to-Class-Marking).
 
+We can just extend our existing tables to include this mapping as shown:
+
+[[images/tn-3-30.png]]
+
 ### Start and Stop Monitoring
 
 We are going to recast this example similarly. In [MTC] A `Start monitoring` a signal to an EE in the client is mapped
