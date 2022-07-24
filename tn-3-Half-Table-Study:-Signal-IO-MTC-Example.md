@@ -1,4 +1,4 @@
-_mint.bridge.tn.3 / Leon Starr / Version 0.3.2 in progress / 22-7-24_
+_mint.bridge.tn.3 / Leon Starr / Version 0.4.0 / 22-7-24_
 
 Chapter eight of [\[MTC\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#mtc-models-to-code-leon-starr-andrew-mangogna-stephen-mellor) examines bridging necessary to support the auto lubrication example. In this note we will re-examine some of that bridging in the context of our bridge domain work.
 
@@ -75,9 +75,13 @@ Here we need to map a one or more client attributes to the same attribute in the
 
 [[images/tn-3-60.png]]
 
-We also need to map the Injector and Continuous Input Point classes and instances. Nothing new here, but here are the tables:
+We're not quite there yet. We want to ensure that any read action on an attribute participating in the `sensor` 
+Marking in the LUBE domain triggers a corresponding read action in the SIO domain. In fact, we have only one such 
+attribute, `Injector.Pressure`, but we can certainly conceive of more.
 
-[[images/bridge-subsystem/tn-3-70.png]]
+The way we make this work is to map the `_read` Model Operation on both sides. Here's how we do it:
 
-We now need to think about the actions. When a read action is invoked on the Injector.Pressure attribute, anywhere in the Lubrication domain, we need to have it obtain its value from a corresponding Continuous Input Point.Value value.
+[[images/tn-3-70.png]]
 
+The Marking instance is the key to making all this work. We don't need to specify a separate map for each `_read` on each 
+client attribute to the `_read` on the `Continuous Input Point.Value`.
