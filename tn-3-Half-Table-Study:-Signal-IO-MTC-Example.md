@@ -1,4 +1,4 @@
-_mint.bridge.tn.3 / Leon Starr / Version 0.3.1 in progress / 22-7-23_
+_mint.bridge.tn.3 / Leon Starr / Version 0.3.2 in progress / 22-7-24_
 
 Chapter eight of [\[MTC\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#mtc-models-to-code-leon-starr-andrew-mangogna-stephen-mellor) examines bridging necessary to support the auto lubrication example. In this note we will re-examine some of that bridging in the context of our bridge domain work.
 
@@ -73,7 +73,7 @@ We want to ensure that when the client reads Inject.Pressure it gets the current
 
 Here we need to map a one or more client attributes to the same attribute in the service domain. We did something similar in tn1 with the Animation example. Here are the attribute to attribute join points:
 
-[[images/bridge-subsystem/tn-3-60.png]]
+[[images/tn-3-60.png]]
 
 We also need to map the Injector and Continuous Input Point classes and instances. Nothing new here, but here are the tables:
 
