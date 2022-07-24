@@ -17,7 +17,10 @@ Informal notes, anything from a photo of a napkin or whiteboard sketch to a neat
 
 | #   | Title | Author | Creation | Modification | Version | Native |
 | :-: | :---- | :----- | :------- | :----------- | :------ | :----- |
-| 3   | [Half Table Study: Signal IO MTC Example](https://github.com/modelint/bridge/wiki/tn-3-Half-Table-Study:-Signal-IO-MTC-Example) | Leon Starr | 2022-7-5 | 2022-7-18 | 0.2.0 in progress | Wiki| 
-| 10   | [Class to Class Marking](https://github.com/modelint/bridge/wiki/tn-10-Class-to-Class-Marking) | Leon Starr | 2022-7-5 | 2022-7-11 | 0.2.0 | Wiki|
+| 1   | [1 Half Table Study: Animation Example](https://github.
+com/modelint/bridge/wiki/tn-1-Half-Table-Study:-Animation-Example) | Leon Starr | 2022-7-5 | 2022-7-23 | 0.3.2 | Wiki| 
+| 3   | [Half Table Study: Signal IO MTC Example](https://github.
+com/modelint/bridge/wiki/tn-3-Half-Table-Study:-Signal-IO-MTC-Example) | Leon Starr | 2022-7-5 | 2022-7-24 | 0.4.0 | Wiki| 
+| 10   | [Class to Class Marking](https://github.com/modelint/bridge/wiki/tn-10-Class-to-Class-Marking) | Leon Starr | 2022-7-5 | 2022-7-11 | 0.3.0 | Wiki|
 | 11   | [Class to Instance Marking](https://github.com/modelint/bridge/wiki/tn-11-Class-to-Instance-Marking) | Leon Starr | 2022-7-5 | 2022-7-17 | 0.2.0 | Wiki|
 | 12   | [Attribute to Instance Marking](https://github.com/modelint/bridge/wiki/tn-12-Attribute-to-Instance-Marking) | Leon Starr | 2022-7-5 | 2022-7-17 | 0.2.0 | Wiki| 
