@@ -56,13 +56,14 @@ Group` class to class mapping.
 MX knows to consult this table since the EE's are wired from the INJECTOR EE to the CGROUP EE and there is a mapping 
 defined between the related classes.
 
+Here are the update mappings:
+
 [[images/tn-3-40.png]]
 
-The next step is to define the ee operations on the service side.
+And here is a visualization of the resulting Egress and Ingress EE Operations. Each Ingress EE Operation executes an 
+activity containing a single event signal action.
 
 [[images/tn-3-50.png]]
-
-And that's it.
 
 ### Update pressure
 
