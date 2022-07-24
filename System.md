@@ -9,3 +9,7 @@ We are not really in the business of specifying and building more than a single 
 
 ### Attributes
 #### Name
+
+This can be any value that describes or identifies a System.
+
+**Type:** System Name, based on String
