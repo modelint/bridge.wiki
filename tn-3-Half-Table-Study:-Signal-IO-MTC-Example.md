@@ -42,8 +42,19 @@ We are going to recast this example similarly. In [MTC] A `Start monitoring` a s
 to an event specification in the service and instances of Injector in the client are mapped to instances
 of `Conversion Group` in the service.
 
-We add an EE for the SIO Conversion Group class named CGROUP. And then, instead of mapping signals to event
+Instead, we add an EE for the SIO `Conversion Group` class named CGROUP. And then, instead of mapping signals to event
 specifications as we did in [MTC], we simply map EE operations together on both sides.
+
+We'll first need to ensure that instances of Injector in the LUBE domain are mapped to instances of `Conversion Group`
+in the SIO domain. This is our standard class to class mapping, but with an added twist.
+
+The Ingress EE Operations on the server (SIO) side each send an event to `me` (self). This would be an instance of 
+the `Conversion Group` class since CGROUP is a proxy for that class. The specific instance is determined by the 
+instance correlation table managed by the MX domain. This correlation is a result of the `Injector-to-Conversion 
+Group` class to class mapping.
+
+MX knows to consult this table since the EE's are wired from the INJECTOR EE to the CGROUP EE and there is a mapping 
+defined between the related classes.
 
 [[images/tn-3-40.png]]
 
