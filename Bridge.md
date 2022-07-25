@@ -1,4 +1,4 @@
-A dependency between two Models such that one plays the role of a client and the other a service to that, and possibly other clients.
+A dependency between two distinct Models where one plays the role of a client and the other a service.
 
 ### Identifiers
 1. Client + Service
