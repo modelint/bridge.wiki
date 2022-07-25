@@ -1,4 +1,4 @@
-A Marking represents a set of mappings across a Bridge for a given purpose for feature.
+A Marking represents a set of mappings across a Bridge for a given purpose or feature.
 
 For example, we might want to mark all sensor based attributes in a client domain so that they can be mapped to a value gathered and refined by a service domain. Multiple mappings are necessary to support this feature and they are all part of a marking we might call 'sensor based values'.
 
