@@ -1,4 +1,4 @@
-_mint.bridge.tn.20 / Leon Starr / Version 0.1.0 / 22-7-29_
+_mint.bridge.tn.20 / Leon Starr / Version 0.1.0 / 22-7-29 in progress_
 
 As modelers, our goal is to deliver a complete software system. As such, we define the term [[System]] as the broadest 
 scope of our modeling effort. Individual models may be essential components of our project, but the THING we deliver 
