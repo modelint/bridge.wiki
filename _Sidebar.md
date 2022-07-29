@@ -16,7 +16,7 @@
 
 #### [12 Attribute to Instance Marking](https://github.com/modelint/bridge/wiki/tn-12-Attribute-to-Instance-Marking)
 
-
+#### [20 How Bridging Works](https://github.com/modelint/bridge/wiki/tn-20-How-Bridging-Works)
 
 
 ---
