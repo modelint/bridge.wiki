@@ -110,5 +110,44 @@ This approach gets the job done with numerous shortcomings:
 * It adds clutter to the models
 * It's ad hoc--the solution is handcrafted to a specific case.
 
+Let's take these one by one.
+
+#### Fault: Specifying the implementation
+The choice of how to map Cabin and Animated Icon instances should be left to the implementation. The modeler need 
+only specify that the two classes are mapped such that each instance of Cabin is represented by an associated 
+instance of Animated Icon should be sufficient. We can leave it to the MX domain to provide structures for the 
+correlation.
+
+We're also telling the implementation that we need a domain operation, that it needs to call an ee operation or a 
+method and so forth. Again, we should leave all this up to the implementation. The modeler should instead focus on 
+specifying what must correspond to what.
+
+#### Fault: Model clutter
+The MX domain knows when an instance of Cabin enters its MOVING state. So why do we need to specify an action in 
+that state? Can't we just let the MX domain know that this state is special and that it triggers a specific activity 
+elsewhwere?
+
+Looking at only one bridging scenario, the EE operation and domain operation may not seem like much work. But there 
+will be many interfaces across domains and they all need to be kept consistent. This can be a lot for work and is 
+prone to accidental inconsistencies and errors.
+
+#### Fault: It's ad hoc
+This bridge was sculpted for a specific purpose. While we might cut and paste a bit to suit a similar scenario, we 
+will still write the domain operation activity differently. This process is error prone, time consuming and 
+it makes it difficult to devise an efficient code generation solution.
+
+### Solution 2: Systematic implicit bridging 
+
+The proposal is to devise an architectural solution for specifying bridges that addressess all of the faults with 
+Solution 1.
+
+Before diving into theory and applicability to other scenarios, let's just apply the proposed solution to our 
+example and then we can explore the mechanisms afterward.
+
+We first introduce the concept of a Bridgeable Element. This is some metamodel component that can participate in a
+Bridge. A class, a state, an attribute, an EE operation are all examples of Bridgeable Elements. In other words, a 
+Bridgeable Element is an instance of certain selected classes in the Shlaer-Mellor metamodel. We also introduce the
+concept of a Marking. A Marking characterizes our specific bridging scenario. Let's name our Marking `cabin color`.  
+
 
 
