@@ -18,3 +18,19 @@ requirements are satsified by a service. And it has been understood that it is n
 specify the implementation of any particular Bridge. But, historically, there has been no systematic, platform and tool 
 independent process defined for how exactly to thread this needle. What exactly must the modeler specify and what 
 exaclty is left to the ingenuity of the programmers or model execution architecture?
+
+This technical note, along with all the referenced models and contributing notes, attempts to fill this gap.
+
+### A naive bridging solution
+
+We'll start by considering the crude, functional approach that many Shlaer-Mellor modelers have employed in lieu of 
+a better option.
+
+In the [Elevator Case Study](https://github.com/modelint/elevator/wiki) an instance of `Cabin` in the `Elevator 
+Management` domain enters its `MOVING` state. This domain plays the role of client since it assumes that there is an 
+administrative GUI represented by a `UI Domain`. The `UI Domain` plays the role of service since it provides the 
+capability to display the overall status of a building's elevator system to an administrative user. Within this 
+domain is an `Animated Icon` entity that we can use to represent the cabin's current movement and status.
+
+For a given instance of `Cabin` in the client domain, we would like its corresponding instance of `Animated Icon` to 
+turn blue whenever the cabin instance enters its `MOVING` state.
