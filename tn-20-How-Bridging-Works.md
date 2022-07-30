@@ -99,6 +99,9 @@ domain operation as follows:
 Since we assume a fixed population, we aren't validating the Animated Icon instance upon selection to ensure that it 
 actually exists.
 
+_Scrall note: Literal values are not supported in Scrall, so you need to use a type selector operation using `[]` 
+brackets to obtain a specific value, color in our case._
+
 ### Solution 1: Review
 
 This approach gets the job done, but it has a number of shortcomings with respect to our stated goals.
