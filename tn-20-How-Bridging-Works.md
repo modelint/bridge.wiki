@@ -85,5 +85,22 @@ associated activity as follows:
     icon .= Animated Icon( clientid : in.shaft ) // Select the corresponding icon instance reference
     icon.Color = RGB Color[#3399FF] // Turn the icon blue
 
-Here we invoke the Color update directly, though we often prefer to invoke a method defined on the Animated Icon 
-class instead.
+There are few common variations on this scheme. 
+
+You might, for example, prefer to invoke a method defined on the Animated Icon class instead of setting the color 
+direclty in the domain operation.
+
+Or encapsulate further by defining an External Entity named `UI` in the `UI` domain as a general purpose client adapter
+and then specify an EE operation such as `Change icon color( icon : Icon ID, color : RBG Color )`. Then we rewrite our
+domain operation as follows:
+
+    UI.Change icon color( icon : Animated Icon( clientid : in.shaft, color : RGB Color[#3399FF] )
+    
+Since we assume a fixed population, we aren't validating the Animated Icon instance upon selection to ensure that it 
+actually exists.
+
+### Solution 1: Review
+
+This approach gets the job done, but it has a number of shortcomings with respect to our stated goals.
+
+
