@@ -104,6 +104,11 @@ brackets to obtain a specific value, color in our case._
 
 ### Solution 1: Review
 
-This approach gets the job done, but it has a number of shortcomings with respect to our stated goals.
+This approach gets the job done with numerous shortcomings:
+
+* It specifies the implementation
+* It adds clutter to the models
+* It's ad hoc--the solution is handcrafted to a specific case.
+
 
 
