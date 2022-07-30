@@ -1,4 +1,4 @@
-_mint.bridge.tn.20 / Leon Starr / Version 0.1.0 / 22-7-29 in progress_
+_mint.bridge.tn.20 / Leon Starr / Version 0.1.1 / 22-7-30 in progress_
 
 As modelers, our goal is to deliver a complete software system. As such, we define the term [[System]] as the broadest 
 scope of our modeling effort. Individual models may be essential components of our project, but the THING we deliver 
@@ -13,7 +13,7 @@ capabilities to be supplied by a separate domain playing a service role.
 Historically, within the Shlaer-Mellor community, the specific method by which the content of a Bridge is specified 
 has been vague and informal.
 
-Now, it has always been assumed that the modeler must specify which requirements are to be imposed by a client and which
+It has always been assumed that the modeler must specify which requirements are to be imposed by a client and which
 requirements are satsified by a service. And it has been understood that it is not the modeler's responsibility to 
 specify the implementation of any particular Bridge. But, historically, there has been no systematic, platform and tool 
 independent process defined for how exactly to thread this needle. What exactly must the modeler specify and what 
@@ -21,16 +21,69 @@ exaclty is left to the ingenuity of the programmers or model execution architect
 
 This technical note, along with all the referenced models and contributing notes, attempts to fill this gap.
 
-### A naive bridging solution
+### Elevator UI bridging example
 
-We'll start by considering the crude, functional approach that many Shlaer-Mellor modelers have employed in lieu of 
-a better option.
+Let's start with an example of a bridging problem.
 
-In the [Elevator Case Study](https://github.com/modelint/elevator/wiki) an instance of `Cabin` in the `Elevator 
-Management` domain enters its `MOVING` state. This domain plays the role of client since it assumes that there is an 
-administrative GUI represented by a `UI Domain`. The `UI Domain` plays the role of service since it provides the 
+In the [Elevator Case Study](https://github.com/modelint/elevator/wiki) an instance of Cabin in the Elevator 
+Management domain enters its MOVING state. This domain plays the role of client since it assumes that there is an 
+administrative GUI represented by a UI domain. This domain plays the role of service since it provides the 
 capability to display the overall status of a building's elevator system to an administrative user. Within this 
-domain is an `Animated Icon` entity that we can use to represent the cabin's current movement and status.
+domain is an Animated Icon entity that we can use to represent the cabin's current movement and status.
 
-For a given instance of `Cabin` in the client domain, we would like its corresponding instance of `Animated Icon` to 
-turn blue whenever the cabin instance enters its `MOVING` state.
+So there is a bridge from the Elevator Management client to the UI service. For a given instance of Cabin in the
+client, we would like its corresponding instance of Animated Icon in the service to turn blue whenever the cabin 
+instance enters its MOVING state.
+
+The modeler needs to specify a correlation between Cabin and Animated Icon instances. For each instance of
+Cabin there must always be a corresponding instance of Animated Icon. The identifier of Cabin is `Cabin.Shaft`, and
+let's say we have Cabin instances `S1`, `S2`, and `S3` in our example. In this system, Cabin instances are not
+dynamically created and deleted at run-time so they can be pre-populated.
+
+The corresponding Animated Icon instances are `I312`, `I97`, and `I264`.
+
+The `Animated Icon.Color` attribute takes on values defined by the `RGB Color` type. Our desired blue color has the 
+value: `#3399FF`.
+
+We would then like to associate the MOVING state of the Cabin lifecycle state machine with this color value.
+
+We also need to somehow correlate the occurrence of a state entry of a specific instance of Cabin with an update of 
+the `Animated Icon.Color` attribute for the instance of Animated Icon corresponding to the Cabin instance.
+
+Our challenge is to specify this bridging scenario so that the MX (model execution) domain has enough information 
+to supply and maintain the required bindings in the implementation. We want the modeler to provide an 
+unambiguous specification that does not prescribe any particular implementation. At the same time, the modeler 
+should not festoon their models with adornments that distract from the essential system specification.
+
+Easier said than done.
+
+Let's start by examining a typical solution to this problem, consider its shortcomings, and then
+see if we can work our way toward something better.
+
+### Solution 1: Explicit bridging
+
+The correspondence between Cabin and Animated Icon instances can be managed by prepopulating each domain with a set 
+of instances and then associating a `Cabin.Shaft` value with its corresponding `Animated Icon.ID` value. One 
+way of specifying this is to add a `clientid` attribute to Animated Icon and set the values appropriately in the 
+initial population. The advantage to managing the correlation on the service side is that it makes it easier to 
+support multiple clients if the need arises.
+
+On the client side we create an external entity (EE) as a proxy for the UI domain, let's call it `UI`.
+
+Then we define an external entity operation on that EE and name it `Cabin moving( shaft : Shaft ID )`
+
+And we'll add an action to the MOVING state activity that calls this operation. In Scrall we would write:
+
+    UI.Cabin moving( shaft )
+
+_Scrall note: Here the local instance's Shaft attribute value is supplied. Scrall requires no `self.` qualification 
+and, since the parameter name matches the attribute name (case insignificant), you don't need to write `shaft : Shaft`._
+
+On the service side, the UI domain supplies a domain operation `ELEV Cabin moving( Shaft: Shaft ID )`. It has an 
+associated activity as follows:
+
+    icon .= Animated Icon( clientid : in.shaft ) // Select the corresponding icon instance reference
+    icon.Color = RGB Color[#3399FF] // Turn the icon blue
+
+Here we invoke the Color update directly, though we often prefer to invoke a method defined on the Animated Icon 
+class instead.
