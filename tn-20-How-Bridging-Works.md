@@ -133,12 +133,12 @@ prone to accidental inconsistencies and errors.
 
 #### Fault: It's ad hoc
 This bridge was sculpted for a specific purpose. While we might cut and paste a bit to suit a similar scenario, we 
-will still write the domain operation activity differently. This process is error prone, time consuming and 
+will still write the domain operation activity differently. This process is error-prone, time-consuming and 
 it makes it difficult to devise an efficient code generation solution.
 
 ### Solution 2: Systematic implicit bridging 
 
-The proposal is to devise an architectural solution for specifying bridges that addressess all of the faults with 
+The proposal is to devise an architectural solution for specifying bridges that addressess all the faults with 
 Solution 1.
 
 Before diving into theory and applicability to other scenarios, let's just apply the proposed solution to our 
@@ -151,8 +151,31 @@ concept of a Marking. A Marking characterizes our specific bridging scenario. Le
 
 To specify the correspondence between instances of Cabin and instances of Animated Icon we must tell our MX domain 
 that we need a class to class mapping. In other words, we would like to take an instance of the metamodel `Class` class
-named `[ Name: Cabin, Domain: Elevator Management ]` and another instance of the same `Class` class named `[ 
+named `Class[ Name: Cabin, Domain: Elevator Management ]` and another instance of the same `Class` class named `Class[ 
 Name: Animated Icon, Domain: UI ]`. We specify the correlation by associating each with our Marking and, in so doing,
 we create two Join Points. One is a Service Facing (SF) Join Point and the other is a Client Facing (CF) Join Point. 
 The rule is that an SF Facing Join Point is represented by exactly one CF Join Point and a CF Join Point represents 
 one or more SF Join Points.
+
+When an SF and a CF Join Point pair are wired together, we have a Mapping illustreated by the following table:
+
+[[images/tn-20/50.png]]
+
+For a class-class mapping, the MX domain must correlate instances of each class using an identifier of each class. 
+While the modeler is not responsible for specifying how this is done, the modeler will need to specify the initial 
+correlated instance populations since, in our example, the instances are not created and deleted at runtime. This 
+means that the MX domain is responsible for providing an empty struture, preferably a table like the one shown below, 
+that can be filled in by the modeler.
+
+[[images/tn-20/60.png]]
+
+The modeler specifies that a moving cabin is blue with our next pair of Join Points. Here we need an instance of the 
+state `State[ Name: MOVING, Class: Cabin, Domain: Elevator Management ]` and type selector
+`Selector[ Value: "#3399FF", Domain: UI ]` Bridgeable Elements to wire together.
+
+To specify that entry into the MOVING state triggers the color change, we need to bind the entry into our MOVING 
+state with the update method
+
+
+, we need to map these two Bridgeable Elements:
+`State[ Name: MOVING, Class: Cabin, Domain: Elevator Management ]` and `[]`
