@@ -157,7 +157,7 @@ we create two Join Points. One is a Service Facing (SF) Join Point and the other
 The rule is that an SF Facing Join Point is represented by exactly one CF Join Point and a CF Join Point represents 
 one or more SF Join Points.
 
-When an SF and a CF Join Point pair are wired together, we have a Mapping illustreated by the following table:
+When an SF and a CF Join Point pair are wired together, we have a Mapping illustrated by the following table:
 
 [[images/tn-20/50.png]]
 
