@@ -1,4 +1,4 @@
-_mint.bridge.tn.20 / Leon Starr / Version 0.1.1 / 22-7-30 in progress_
+_mint.bridge.tn.20 / Leon Starr / Version 0.1.2 / 22-8-2 in progress_
 
 As modelers, our goal is to deliver a complete software system. As such, we define the term [[System]] as the broadest 
 scope of our modeling effort. Individual models may be essential components of our project, but the THING we deliver 
@@ -34,6 +34,8 @@ domain is an Animated Icon entity that we can use to represent the cabin's curre
 So there is a bridge from the Elevator Management client to the UI service. For a given instance of Cabin in the
 client, we would like its corresponding instance of Animated Icon in the service to turn blue whenever the cabin 
 instance enters its MOVING state.
+
+[[images/tn-20/tn-20-10.png]]
 
 The modeler needs to specify a correlation between Cabin and Animated Icon instances. For each instance of
 Cabin there must always be a corresponding instance of Animated Icon. The identifier of Cabin is `Cabin.Shaft`, and
