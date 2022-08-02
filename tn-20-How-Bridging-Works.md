@@ -140,10 +140,16 @@ This bridge was sculpted for a specific purpose. While we might cut and paste a 
 will still write the domain operation activity differently. This process is error-prone, time-consuming and 
 it makes it difficult to devise an efficient code generation solution.
 
+#### Fault: Tool specific solution
+
+One or more aspects of the bridging solution may be specific to the chosen modeling tool. The mechanism for wiring 
+the EE Operation to the Domain Operation might be handled specially depending on what platform you use to build your 
+models.
+
 ### Solution 2: Systematic implicit bridging 
 
-The proposal is to devise an architectural solution for specifying bridges that addressess all the faults with 
-Solution 1.
+The proposal is to devise a systematic, tool independent solution for specifying bridges that addressess all the 
+faults with Solution 1 and that doesn't require and changes to the underlying Shlaer-Mellor modeling methodology.
 
 Before diving into theory and applicability to other scenarios, let's just apply the proposed solution to our 
 example and then we can explore the mechanisms afterward.
