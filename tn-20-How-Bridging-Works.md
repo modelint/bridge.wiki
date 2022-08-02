@@ -169,7 +169,7 @@ one or more SF Join Points.
 
 When an SF and a CF Join Point pair are wired together, we have a Mapping illustrated by the following table:
 
-[[images/tn-20/50.png]]
+[[images/tn-20/tn-20-50.png]]
 
 For a class-class mapping, the MX domain must correlate instances of each class using an identifier of each class. 
 While the modeler is not responsible for specifying how this is done, the modeler will need to specify the initial 
