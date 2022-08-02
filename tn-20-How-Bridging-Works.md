@@ -177,7 +177,7 @@ correlated instance populations since, in our example, the instances are not cre
 means that the MX domain is responsible for providing an empty struture, preferably a table like the one shown below, 
 that can be filled in by the modeler.
 
-[[images/tn-20/60.png]]
+[[images/tn-20/tn-20-60.png]]
 
 We'll define both an EE and an EE Operation on the UI service using the system defined in Andrew's EE paper.
 In this system we define the EE as a proxy for the Animated Icon class and we'll name it `ANIM ICON`.
