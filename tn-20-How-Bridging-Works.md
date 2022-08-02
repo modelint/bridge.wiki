@@ -87,7 +87,9 @@ associated activity as follows:
     icon .= Animated Icon( clientid : in.shaft ) // Select the corresponding icon instance reference
     icon.Color = RGB Color[#3399FF] // Turn the icon blue
 
-There are few common variations on this scheme. 
+There are few common variations on this scheme.
+
+[[images/tn-20/tn-20-20.png]]
 
 You might, for example, prefer to invoke a method defined on the Animated Icon class instead of setting the color 
 direclty in the domain operation.
