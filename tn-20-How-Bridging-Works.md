@@ -238,3 +238,10 @@ Here's a summary of what the modeler has specified:
 5. The modeler expects to supply a value for the state-parameter mapping
 6. The modeler expects the MX domain to generate tables or alternate structures for items 4 and 5
 
+Before taking a deep dive into the theory and model supporting solution as well as its extensibility to other 
+briding scenarios, let's consider how it stacks up to Solution 1 with respect to our cabin color example.
+
+### Model clutter reduced
+* There is no longer any action required in the MOVING state.
+* Only one EE Operation is required and that operation requires only a single action.
+
