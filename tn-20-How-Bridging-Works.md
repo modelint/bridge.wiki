@@ -304,3 +304,7 @@ From here on in we'll only show the instances relevant to our example. We should
 Bridgeable Elements (every class, attribute, state, etc) in a given domain so that they are available for 
 consideration while constructing our bridge specifications. So remember that the population of Bridgeable Element 
 will normally be proportional to the size and complexity of your domain.
+
+Here is the section of the Bridge domain that models the metamodel information.
+
+[[images/tn-20/tn-20-105.png]]
