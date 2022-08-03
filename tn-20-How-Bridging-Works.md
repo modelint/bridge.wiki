@@ -67,9 +67,9 @@ see if we can work our way toward something better.
 
 The correspondence between Cabin and Animated Icon instances can be managed by prepopulating each domain with a set 
 of instances and then associating a `Cabin.Shaft` value with its corresponding `Animated Icon.ID` value. One 
-way of specifying this is to add a `clientid` attribute to Animated Icon and set the values appropriately in the 
+way of specifying this is to add a `_clientid` attribute to Animated Icon and set the values appropriately in the 
 initial population. The advantage to managing the correlation on the service side is that it makes it easier to 
-support multiple clients if the need arises.
+support multiple clients if the need arises. (The underscore indicates that this is a special bridging attribute).
 
 On the client side we create an external entity (EE) as a proxy for the UI domain, let's call it `UI`.
 
@@ -85,27 +85,28 @@ and, since the parameter name matches the attribute name (case insignificant), y
 On the service side, the UI domain supplies a domain operation `ELEV Cabin moving( Shaft: Shaft ID )`. It has an 
 associated activity as follows:
 
-    icon .= Animated Icon( clientid : in.shaft ) // Select the corresponding icon instance reference
-    icon.Color = RGB Color[#3399FF] // Turn the icon blue
+    ai .= Animated Icon( _clientid : in.shaft ) // Select the corresponding icon instance reference
+    UI.Change icon color( icon : ai, color : RBB Color[#3399FF] )
 
-There are few common variations on this scheme.
+_Scrall note: Literal values are not supported in Scrall, so you need to use a type selector operation using `[]`
+brackets to obtain a specific value, color in our case._
+
+The call to a local UI external entity makes it possible to define a client independent model level interface. There 
+the UI external entity operation is defined as follows:
+
+    in.icon.Color = in.color
+
+_Scrall note: The incoming `ai` value is an instance reference whose `Color` attribute is set to the incoming color 
+value._
 
 [[images/tn-20/tn-20-20.png]]
 
+There are few common variations on this scheme.
+
 You might, for example, prefer to invoke a method defined on the Animated Icon class instead of setting the color 
-directly in the domain operation.
+directly in the domain operation or the UI external entity.
 
-Or encapsulate further by defining an External Entity named `UI` in the `UI` domain as a general purpose client adapter
-and then specify an EE operation such as `Change icon color( icon : Icon ID, color : RBG Color )`. Then we rewrite our
-domain operation as follows:
-
-    UI.Change icon color( icon : Animated Icon( clientid : in.shaft, color : RGB Color[#3399FF] )
-    
-Since we assume a fixed population, we aren't validating the Animated Icon instance upon selection to ensure that it 
-actually exists.
-
-_Scrall note: Literal values are not supported in Scrall, so you need to use a type selector operation using `[]` 
-brackets to obtain a specific value, color in our case._
+Since we assume a fixed population, we aren't validating the Animated Icon instance upon selection.
 
 ### Solution 1: Review
 
