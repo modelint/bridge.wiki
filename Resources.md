@@ -5,7 +5,7 @@ Here are some links to documents that inform the bridging domain.
 ##### [OOA96] [The OOA96 Report, Sally Shlaer, Neil Lang](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/project-technology/OOA96.pdf)
 The Shlaer-Mellor Methodology in a nutshell
 
-##### [BB94] [Building Bridges: A Preliminary Report](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/project-technology/bldbridg.pdf)
+##### [BB94] [Building Bridges: A Preliminary Report, Sally Shlaer](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/project-technology/bldbridg.pdf)
 The half table paper
 
 ##### [EE] [Notes on External Entities in xUML: Organizing and Understanding Bridging, Andrew Mangogna](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/model-realization/ee.pdf)
