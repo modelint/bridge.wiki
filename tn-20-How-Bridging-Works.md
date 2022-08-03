@@ -51,7 +51,7 @@ value: `#3399FF`.
 We would then like to associate the MOVING state of the Cabin lifecycle state machine with this color value.
 
 We also need to somehow correlate the occurrence of a state entry of a specific instance of Cabin with an update of 
-the `Animated Icon.Color` attribute for the instance of Animated Icon corresponding to the Cabin instance.
+the `Animated Icon.Color` attribute of the corresponding Animated Icon instance.
 
 Our challenge is to specify this bridging scenario so that the MX (model execution) domain has enough information 
 to supply and maintain the required bindings in the implementation. We want the modeler to provide an 
