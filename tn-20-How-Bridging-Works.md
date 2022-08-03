@@ -266,3 +266,11 @@ Points across a Bridge. That said, there is lots of room for tool support to mak
 draw or select connections and such.
 
 ## The Bridge Domain
+
+Our bridging solution proposes that bridge specification is not a subsystem within the Shlaer-Mellor Metamodel. The
+Shlaer-Mellor metamodel describes how to specify the content of domains as well as the client-service dependency among
+them. But the metamodel stops short of specifying the bridging mechanics. For the usual modeling reasons, it turns out 
+that bridge specification is best handled in its own domain.
+
+We'll work our way through the concepts here, but if you are impatient, you may want to read the
+[[Bridge Subsystem Model Diagram]] and associated wiki descriptions directly.
