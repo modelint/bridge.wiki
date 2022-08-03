@@ -282,6 +282,25 @@ Metaclass Verbs such as <create>, <delete>, <update>, <enter> and do forth. Note
 Nouns. The <create> and <delete> Verbs are only relevant to the Class nound as they represent the creation and 
 deletion of instances. The <update> Verb is relevant only to the attribute Noun.
 
-Here is a population of the Bridge Domain for these classes for our cabin color example.
+Here is a population of the Bridge Domain for some commonly useful metamodel classes. Only a subset of these 
+instances are relevant to our example. We will normally populate these tables with all potentially bridgeable 
+metamodel components.
 
 [[images/tn-20/tn-20-90.png]]
+
+Note that the Verbs don't necessarily correspond to metamodel classes, but they should correspond to some features 
+of the metamodel.
+
+Now lets focus on the instances of a populated metamodel rather than the metamodel structure itself. imagine a metamodel
+populated with data representing one or more models such as the Elevator Management and UI domains in our example. 
+Here we obtain our Bridgeable Element instances.
+
+Just as we have Noun and Verb Metaclasses, our instances are Noun and Verb Elements making up our total population 
+of Bridgeble Elements as shown:
+
+[[images/tn-20/tn-20-100.png]]
+
+From here on in we'll only show the instances relevant to our example. We should populate the full set of available 
+Bridgeable Elements (every class, attribute, state, etc) in a given domain so that they are available for 
+consideration while constructing our bridge specifications. So remember that the population of Bridgeable Element 
+will normally be proportional to the size and complexity of your domain.
