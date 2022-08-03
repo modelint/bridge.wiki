@@ -158,10 +158,10 @@ models.
 ### Solution 2: Systematic implicit bridging 
 
 The proposal is to devise a systematic, tool independent solution for specifying bridges that addressess all the 
-faults with Solution 1 and that doesn't require and changes to the underlying Shlaer-Mellor modeling methodology.
+faults with Solution 1. Also we prefer not to alter the Shlaer-Mellor modeling methodology in the process.
 
-Before diving into theory and applicability to other scenarios, let's just apply the proposed solution to our 
-example and then we can explore the mechanisms afterward.
+Before diving into theory, formalization, and extensibility to other scenarios, let's just apply the proposed 
+solution to our one example and then we can explore the underlying mechanisms afterward.
 
 We first introduce the concept of a Bridgeable Element. This is some metamodel component that can participate in a
 Bridge. A class, a state, an attribute, an EE operation are all examples of Bridgeable Elements. In other words, a 
