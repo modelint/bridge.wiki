@@ -93,7 +93,7 @@ There are few common variations on this scheme.
 [[images/tn-20/tn-20-20.png]]
 
 You might, for example, prefer to invoke a method defined on the Animated Icon class instead of setting the color 
-direclty in the domain operation.
+directly in the domain operation.
 
 Or encapsulate further by defining an External Entity named `UI` in the `UI` domain as a general purpose client adapter
 and then specify an EE operation such as `Change icon color( icon : Icon ID, color : RBG Color )`. Then we rewrite our
@@ -114,6 +114,7 @@ This approach gets the job done with numerous shortcomings:
 * It specifies the implementation
 * It adds clutter to the models
 * It's ad hoc--the solution is handcrafted to a specific case.
+* It is partially tool dependent
 
 Let's take these one by one.
 
