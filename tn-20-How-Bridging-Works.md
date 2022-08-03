@@ -19,7 +19,7 @@ specify the implementation of any particular Bridge. But, historically, there ha
 independent process defined for how exactly to thread this needle. What exactly must the modeler specify and what 
 exaclty is left to the ingenuity of the programmers or model execution architecture?
 
-This technical note, along with all the referenced models and contributing notes, attempts to fill this gap.
+This technical note, along with the supporting models and notes in this wiki, attempts to fill this gap.
 
 ### Elevator UI bridging example
 
