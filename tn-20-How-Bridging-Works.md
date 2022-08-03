@@ -267,10 +267,21 @@ draw or select connections and such.
 
 ## The Bridge Domain
 
-Our bridging solution proposes that bridge specification is not a subsystem within the Shlaer-Mellor Metamodel. The
+Solution 2 proposes that bridge specification is not a subsystem within the Shlaer-Mellor Metamodel. The
 Shlaer-Mellor metamodel describes how to specify the content of domains as well as the client-service dependency among
 them. But the metamodel stops short of specifying the bridging mechanics. For the usual modeling reasons, it turns out 
 that bridge specification is best handled in its own domain.
 
 We'll work our way through the concepts here, but if you are impatient, you may want to read the
 [Bridge Subsystem Class Diagram](https://github.com/modelint/bridge/blob/main/models/bridge-subsystem-cd.pdf) and associated wiki descriptions directly.
+
+We start with the idea that a subset of the classes found in the Shlaer-Mellor metamodel are selected as Bridgeable 
+Element candidates. The classes class, state, attribute, for example, are such candidates. We then populate them 
+into the Metaclass class in our Bridge Specification domain. We think of these as Metaclass Nouns. There are also 
+Metaclass Verbs such as <create>, <delete>, <update>, <enter> and do forth. Note that a Verb only applies to dertain 
+Nouns. The <create> and <delete> Verbs are only relevant to the Class nound as they represent the creation and 
+deletion of instances. The <update> Verb is relevant only to the attribute Noun.
+
+Here is a population of the Bridge Domain for these classes for our cabin color example.
+
+[[images/tn-20/tn-20-90.png]]
