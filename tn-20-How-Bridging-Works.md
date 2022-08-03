@@ -273,4 +273,4 @@ them. But the metamodel stops short of specifying the bridging mechanics. For th
 that bridge specification is best handled in its own domain.
 
 We'll work our way through the concepts here, but if you are impatient, you may want to read the
-[[Bridge Subsystem Model Diagram]] and associated wiki descriptions directly.
+[[Bridge Subsystem Class Diagram]] and associated wiki descriptions directly.
