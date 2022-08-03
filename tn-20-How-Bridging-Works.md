@@ -165,8 +165,11 @@ solution to our one example and then we can explore the underlying mechanisms af
 
 We first introduce the concept of a Bridgeable Element. This is some metamodel component that can participate in a
 Bridge. A class, a state, an attribute, an EE operation are all examples of Bridgeable Elements. In other words, a 
-Bridgeable Element is an instance of certain selected classes in the Shlaer-Mellor metamodel. We also introduce the
-concept of a Marking. A Marking characterizes our specific bridging scenario. Let's name our Marking `cabin color`.  
+Bridgeable Element is an instance of some class in the Shlaer-Mellor metamodel. Not every metamodel class is a good
+candidate for a Bridgeable Element, but many are. We also introduce the
+concept of a Marking. A Marking characterizes our specific bridging scenario. Let's name our Marking `cabin color`. 
+As we will see, Marking provides essential context so that both the modeler and the Model Execution (MX) domain can 
+populate and maintain a variety of bridge scenarios.
 
 To specify the correspondence between instances of Cabin and instances of Animated Icon we must tell our MX domain 
 that we need a class to class mapping. In other words, we would like to take an instance of the metamodel `Class` class
