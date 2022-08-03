@@ -163,11 +163,11 @@ faults with Solution 1. Also we prefer not to alter the Shlaer-Mellor modeling m
 Before diving into theory, formalization, and extensibility to other scenarios, let's just apply the proposed 
 solution to our one example and then we can explore the underlying mechanisms afterward.
 
-We first introduce the concept of a Bridgeable Element. This is some metamodel component that can participate in a
+We first introduce the concept of a [[Bridgeable Element]]. This is some metamodel component that can participate in a
 Bridge. A class, a state, an attribute, an EE operation are all examples of Bridgeable Elements. In other words, a 
 Bridgeable Element is an instance of some class in the Shlaer-Mellor metamodel. Not every metamodel class is a good
 candidate for a Bridgeable Element, but many are. We also introduce the
-concept of a Marking. A Marking characterizes a specific bridging scenario. Let's name our Marking `cabin color`. 
+concept of a [[Marking]]. A Marking characterizes a specific bridging scenario. Let's name our Marking `cabin color`. 
 As we will see, Marking provides essential context so that both the modeler and the Model Execution (MX) domain can 
 populate and maintain a variety of bridging scenarios.
 
@@ -175,11 +175,12 @@ To specify the correspondence between instances of Cabin and instances of Animat
 that we need a class to class mapping. In other words, we would like to take an instance of the metamodel `Class` class
 named `Class[ Name: Cabin, Domain: ELEV ]` and another instance of the same `Class` class named `Class[ 
 Name: Animated Icon, Domain: UI ]`. We specify the correlation by associating each with our Marking and, in so doing,
-we create two Join Points. One is a Service Facing (SF) Join Point and the other is a Client Facing (CF) Join Point. 
-The rule is that an SF Facing Join Point is represented by exactly one CF Join Point and a CF Join Point represents 
-one or more SF Join Points.
+we create two [[Join Point]]s. One is a [[Service Facing Join Point]] (SF Join Point) and the other is a [[Client 
+Facing 
+Join Point]] (CF Join Point). The rule is that an SF Facing Join Point is represented by exactly one CF Join Point and 
+a CF Join Point represents one or more SF Join Points.
 
-When an SF and a CF Join Point pair are wired together, we have a Mapping illustrated by the following table:
+When an SF and a CF Join Point pair are wired together, we have a [[Mapping]] illustrated by the following table:
 
 [[images/tn-20/tn-20-50.png]]
 
@@ -191,7 +192,7 @@ that can be filled in by the modeler.
 
 [[images/tn-20/tn-20-60.png]]
 
-We'll define both an EE and an EE Operation on the UI service using the system defined in Andrew's EE paper.
+We'll define both an EE and an EE Operation on the UI service using the system defined in [Andrew's EE paper](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#ee-notes-on-external-entities-in-xuml-organizing-and-understanding-bridging).
 In this system we define the EE as a proxy for the Animated Icon class and we'll name it `ANIM ICON`.
 On that EE, we define our operation as folows:
 `ANIM ICON.Change icon color( color : RGB Color ] )` There is no need for an Icon ID parameter since our EE 
