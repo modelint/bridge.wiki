@@ -167,13 +167,13 @@ We first introduce the concept of a Bridgeable Element. This is some metamodel c
 Bridge. A class, a state, an attribute, an EE operation are all examples of Bridgeable Elements. In other words, a 
 Bridgeable Element is an instance of some class in the Shlaer-Mellor metamodel. Not every metamodel class is a good
 candidate for a Bridgeable Element, but many are. We also introduce the
-concept of a Marking. A Marking characterizes our specific bridging scenario. Let's name our Marking `cabin color`. 
+concept of a Marking. A Marking characterizes a specific bridging scenario. Let's name our Marking `cabin color`. 
 As we will see, Marking provides essential context so that both the modeler and the Model Execution (MX) domain can 
-populate and maintain a variety of bridge scenarios.
+populate and maintain a variety of bridging scenarios.
 
-To specify the correspondence between instances of Cabin and instances of Animated Icon we must tell our MX domain 
+To specify the correspondence between instances of Cabin and instances of Animated Icon, we must tell our MX domain 
 that we need a class to class mapping. In other words, we would like to take an instance of the metamodel `Class` class
-named `Class[ Name: Cabin, Domain: Elevator Management ]` and another instance of the same `Class` class named `Class[ 
+named `Class[ Name: Cabin, Domain: ELEV ]` and another instance of the same `Class` class named `Class[ 
 Name: Animated Icon, Domain: UI ]`. We specify the correlation by associating each with our Marking and, in so doing,
 we create two Join Points. One is a Service Facing (SF) Join Point and the other is a Client Facing (CF) Join Point. 
 The rule is that an SF Facing Join Point is represented by exactly one CF Join Point and a CF Join Point represents 
