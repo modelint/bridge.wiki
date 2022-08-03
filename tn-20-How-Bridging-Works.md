@@ -1,4 +1,4 @@
-_mint.bridge.tn.20 / Leon Starr / Version 0.1.2 / 22-8-2 in progress_
+_mint.bridge.tn.20 / Leon Starr / Version 0.1.3 / 22-8-3 in progress_
 
 Our goal, as modelers, is to specify a complete software system. Here we define the term [[System]] as the broadest 
 scope of our modeling effort. Individual models may be essential components of our project, but the THING we deliver 
@@ -114,6 +114,7 @@ This approach gets the job done with numerous shortcomings:
 * It specifies the implementation
 * It adds clutter to the models
 * It's ad hoc--the solution is handcrafted to a specific case.
+* It is procedural rather than declarative
 * It is partially tool dependent
 
 Let's take these one by one.
@@ -141,6 +142,12 @@ prone to accidental inconsistencies and errors.
 This bridge was sculpted for a specific purpose. While we might cut and paste a bit to suit a similar scenario, we 
 will still write the domain operation activity differently. This process is error-prone, time-consuming and 
 it makes it difficult to devise an efficient code generation solution.
+
+#### Fault: Procedural rather than declarative
+The entire solution involves actions and operations chained together. In some tool environments even the populated 
+elements are defined with a series of create actions. Such procedural solutions are prone to error, require 
+excessive action language, and lead to excess run-time code. We would like a solution that necessitates as
+few actions and operations as possible.
 
 #### Fault: Tool specific solution
 
