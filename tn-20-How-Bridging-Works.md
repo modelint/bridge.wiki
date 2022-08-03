@@ -201,16 +201,15 @@ Okay, we've got everything we need on the service side.
 [[images/tn-20/tn-20-70.png]]
 
 To specify that entry into the MOVING state triggers the color change EE operation, we need to introduce the concept of 
-Metaclass
-Nouns and Verbs. Metaclasses like `class` , `state`, `attribute` and such are Noun Metaclasses. Metaclasses like
+Metaclass Nouns and Verbs. Metaclasses like `class` , `state`, `attribute` and such are Noun Metaclasses. Metaclasses like
 `create`, `delete`, `state entry`, and `update` are Verb Metaclasses. As we will see, Verb Metaclasses are the key to
 implicit bridging.
 
 We will wire the `state entry` Bridgeable Element as a Service Facing Join Point with a Client Facing Join Point
 representing our color changing EE Operation.
 
-To map our state to the desired color, we wire `State[ Name: MOVING, Class: Cabin, Domain: ELEV` ] to the `Mapped 
-Parameter Value` Join Point described earlier.
+To map our state to the desired color, we wire `State[ Name: MOVING, Class: Cabin, Domain: ELEV` ] to the `Parameter`
+Join Point.
 
 Here are the updated tables:
 
