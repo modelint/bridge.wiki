@@ -192,7 +192,8 @@ that can be filled in by the modeler.
 
 [[images/tn-20/tn-20-60.png]]
 
-We'll define both an EE and an EE Operation on the UI service using the system defined in [Andrew's EE paper](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#ee-notes-on-external-entities-in-xuml-organizing-and-understanding-bridging).
+We'll define both an EE and an EE Operation on the UI service using the system defined in
+[Andrew's EE paper](https://github.com/modelint/bridge/wiki/Resources).
 In this system we define the EE as a proxy for the Animated Icon class and we'll name it `ANIM ICON`.
 On that EE, we define our operation as folows:
 `ANIM ICON.Change icon color( color : RGB Color ] )` There is no need for an Icon ID parameter since our EE 
