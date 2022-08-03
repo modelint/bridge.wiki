@@ -38,7 +38,7 @@ instance of Animated Icon on the service side to turn blue whenever the cabin in
 
 [[images/tn-20/tn-20-10.png]]
 
-The modeler needs to specify a correlation between Cabin and Animated Icon instances. For each instance of
+The modeler needs to specify a correlation between the Cabin and Animated Icon instances. For each instance of
 Cabin there must always be a corresponding instance of Animated Icon. The identifier of Cabin is `Cabin.Shaft`, and
 let's say we have Cabin instances `S1`, `S2`, and `S3` in our example. In this system, Cabin instances are not
 dynamically created and deleted at run-time so they can be pre-populated.
