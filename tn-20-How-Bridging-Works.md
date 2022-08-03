@@ -31,9 +31,10 @@ administrative GUI represented by a UI domain. This domain plays the role of ser
 capability to display the overall status of a building's elevator system to an administrative user. Within this 
 domain is an Animated Icon entity that we can use to represent the cabin's current movement and status.
 
-So there is a bridge from the Elevator Management client to the UI service. For a given instance of Cabin in the
-client, we would like its corresponding instance of Animated Icon in the service to turn blue whenever the cabin 
-instance enters its MOVING state.
+There is then a bridge from the Elevator Management client to the UI service.
+
+In the context of this bridge, for a given instance of Cabin on the client side, we would like a corresponding 
+instance of Animated Icon on the service side to turn blue whenever the cabin instance enters its MOVING state.
 
 [[images/tn-20/tn-20-10.png]]
 
