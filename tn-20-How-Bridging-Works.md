@@ -198,7 +198,7 @@ local instance._
 
 Okay, we've got everything we need on the service side.
 
-[[images/tn-20/tn-20-80.png]]
+[[images/tn-20/tn-20-70.png]]
 
 To specify that entry into the MOVING state triggers the color change EE operation, we need to introduce the concept of 
 Metaclass
