@@ -35,14 +35,16 @@
 + [[Join Point]]
 + [[Marking]]
 + [[Mapping]]
-+ [[Metaclass Entity]]
-+ [[Metaclass Operation]]
 + [[Metaclass]]
++ [[Metaclass Operation]]
 + [[Model]]
-+ [[Model Element]]
-+ [[Model Operation]]
++ [[Noun Element]]
++ [[Verb Element]]
++ [[Noun]]
 + [[Service Facing Join Point]]
 + [[System]]
++ [[Verb]]
+
 
 
 
