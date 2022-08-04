@@ -309,3 +309,6 @@ Bridgeable Elements (every class, attribute, state, etc) in a given domain so th
 consideration while constructing our bridge specifications. So remember that the population of Bridgeable Element 
 will normally be proportional to the size and complexity of your domain.
 
+Here is the corresponding section of the class diagram:
+
+[[images/tn-20/tn-20-120.png]]
