@@ -223,6 +223,10 @@ implicit bridging.
 We will wire the `enter` Bridgeable Element as a Service Facing Join Point with a Client Facing Join Point
 representing our color changing EE Operation.
 
+Wait! How does the MX domain know that the <enter> Verb applies to that particular state, `MOVING`? That's the magic 
+of the Marking. We must define a Marking in such a way that there is no ambiguity. Only one <enter> state 
+combination is allowed. With two states, you would need to define two separate Markings.
+
 To map our state to the desired color, we wire `State[ Name: MOVING, Class: Cabin, Domain: ELEV` ] to the `Parameter`
 Join Point.
 
@@ -238,6 +242,7 @@ Here's a summary of what the modeler has specified:
 4. The modeler expects to supply correlated identifier values for the class-class mapping
 5. The modeler expects to supply a value for the state-parameter mapping
 6. The modeler expects the MX domain to generate tables or alternate structures for items 4 and 5
+
 
 Before taking a deep dive into the theory and model supporting solution as well as its extensibility to other 
 briding scenarios, let's consider how it stacks up to Solution 1 with respect to our cabin color example.
