@@ -332,3 +332,6 @@ Now let's populate our Marking, Join Points, and Mapping classes.
 And here is the relevant class model section:
 
 [[images/tn-20/tn-20-140.png]]
+
+The MX domain has enough information to generate the following tables which must be filled in by the modeler or
+subject-matter expert.
