@@ -335,3 +335,5 @@ And here is the relevant class model section:
 
 The MX domain has enough information to generate the following tables which must be filled in by the modeler or
 subject-matter expert.
+
+[[images/tn-20/tn-20-135.png]]
