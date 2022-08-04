@@ -309,6 +309,18 @@ Bridgeable Elements (every class, attribute, state, etc) in a given domain so th
 consideration while constructing our bridge specifications. So remember that the population of Bridgeable Element 
 will normally be proportional to the size and complexity of your domain.
 
+The Bridgeable Element (BE) ID's are locally unique to each Model. We use the term Model in the Bridge Specification 
+domain to represent the metamodel concept of a Shlaer-Mellor domain. This ID scheme solves the problem of dealing 
+with single and multiple attribute identifiers in the metamodel as implied by the `Noun Element.Description` attribute. 
+But the description is just that, an informal description that makes it easier to interpret the instances. The MX 
+domain doesn't really need it.
+
+As you may have observed by now, we populate the Bridge Specification domain with the exact same system we are 
+describing. Bridge Specification and the Shlaer-Mellor metamodel domains are just... Models. So there's a bit 
+of recursion going on here. We mark the metamodel and use it to populate the Bridge Specification Domain.
+So there is a classes-class mapping from Metamodel instances to Bridgeable Element instances. It is similar to the 
+mechanism we are using to map Cabin and Animated Icon instances.
+
 Here is the corresponding section of the class diagram:
 
 [[images/tn-20/tn-20-120.png]]
