@@ -324,3 +324,11 @@ mechanism we are using to map Cabin and Animated Icon instances.
 Here is the corresponding section of the class diagram:
 
 [[images/tn-20/tn-20-120.png]]
+
+Now let's populate our Marking, Join Points, and Mapping classes.
+
+[[images/tn-20/tn-20-130.png]]
+
+And here is the relevant class model section:
+
+[[images/tn-20/tn-20-140.png]]
