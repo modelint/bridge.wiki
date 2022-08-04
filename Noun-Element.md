@@ -1,8 +1,7 @@
-A Model Element is some instance of a Metaclass Entity.
+A Noun Element is some instance of a Noun.
 
 For example, in the animation example described in [tn1](https://github.com/modelint/bridge/wiki/tn-1-Half-Table-Study:-Animation-Example),
- `Light`, `Camera`, and `Shape` are each Model Elements which themselves are all instances of the `Class` Metaclass 
-Entity.
+ `Light`, `Camera`, and `Shape` are each Noun Elements which themselves are all instances of the `Class`Noun.
 
 So imagine absolutely every element in a Model that can potentially be bridged to or from (minus the Metaclass 
 Operations) and you have the population of a Model Element. For a Shlaer-Mellor Model this is going to be every 
@@ -18,7 +17,7 @@ easier to figure out what a BE ID value is representing using a Description attr
 ### Attributes
 #### Description
 
-This is a name, qualified to some extent, that describes the Model Element. We can imagine using some kind of 
+This is a name, qualified to some extent, that describes the Noun. We can imagine using some kind of 
 formatter to generate the name so that we can clearly see what metamodel instance is being repreented by any given 
 BE ID value.
 
